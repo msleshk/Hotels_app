@@ -2,3 +2,6 @@ databaseChangeLog:
   - include:
       file: changes/001-create-hotels-table.yaml
       relativeToChangelogFile: true
+  - include:
+      file: changes/002-create-dataset.yaml
+      relativeToChangelogFile: true

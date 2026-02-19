@@ -1,0 +1,105 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-insert-test-data
+      author: msleshk
+      changes:
+
+        # Hotel 1
+        - insert:
+            tableName: hotels
+            columns:
+              - column: { name: name, value: "DoubleTree by Hilton Minsk" }
+              - column: { name: description, value: "Luxury hotel in Minsk city center with panoramic views." }
+              - column: { name: brand, value: "Hilton" }
+              - column: { name: house_number, valueNumeric: 9 }
+              - column: { name: street, value: "Pobediteley Avenue" }
+              - column: { name: city, value: "Minsk" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "220004" }
+              - column: { name: phone, value: "+375 17 309-80-00" }
+              - column: { name: email, value: "doubletreeminsk.info@hilton.com" }
+              - column: { name: check_in, value: "14:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        # Hotel 2
+        - insert:
+            tableName: hotels
+            columns:
+              - column: { name: name, value: "Marriott Moscow Grand" }
+              - column: { name: description, value: "Premium hotel in central Moscow." }
+              - column: { name: brand, value: "Marriott" }
+              - column: { name: house_number, valueNumeric: 15 }
+              - column: { name: street, value: "Tverskaya Street" }
+              - column: { name: city, value: "Moscow" }
+              - column: { name: country, value: "Russia" }
+              - column: { name: post_code, value: "125009" }
+              - column: { name: phone, value: "+7 495 123-45-67" }
+              - column: { name: email, value: "info@marriottmoscow.com" }
+              - column: { name: check_in, value: "15:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        # Hotel 3
+        - insert:
+            tableName: hotels
+            columns:
+              - column: { name: name, value: "Hilton Garden Inn Mogilev" }
+              - column: { name: description, value: "Comfortable stay in Mogilev." }
+              - column: { name: brand, value: "Hilton" }
+              - column: { name: house_number, valueNumeric: 3 }
+              - column: { name: street, value: "Leninskaya Street" }
+              - column: { name: city, value: "Mogilev" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "212030" }
+              - column: { name: phone, value: "+375 222 70-00-00" }
+              - column: { name: email, value: "info@hiltongardenmogilev.com" }
+              - column: { name: check_in, value: "14:00" }
+              - column: { name: check_out, value: "11:00" }
+
+        # -------------------------
+        # Amenities
+        # -------------------------
+
+        # Hotel 1 amenities
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: amenity, value: "Free parking" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: amenity, value: "Free WiFi" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: amenity, value: "Fitness center" }
+
+        # Hotel 2 amenities
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 2 }
+              - column: { name: amenity, value: "Free WiFi" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 2 }
+              - column: { name: amenity, value: "Business center" }
+
+        # Hotel 3 amenities
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 3 }
+              - column: { name: amenity, value: "Free parking" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 3 }
+              - column: { name: amenity, value: "Pet-friendly rooms" }
